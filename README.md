@@ -1,5 +1,7 @@
 # Pós-atendimento e Avaliações
 
+> **Aplicação online:** [https://mvneves-dev.github.io/coleta-automatica-de-avaliacoes/](https://mvneves-dev.github.io/coleta-automatica-de-avaliacoes/)
+
 Organize atendimentos, prepare convites de avaliação revisáveis e acompanhe respostas e reclamações sem automatizar o contato com clientes.
 
 [![React](https://img.shields.io/badge/React-18.3.1-61DAFB?logo=react&logoColor=white)](https://react.dev/)
